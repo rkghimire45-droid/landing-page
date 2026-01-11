@@ -1,0 +1,89 @@
+.stories {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 60px;
+  padding: 100px 6%;
+  background: radial-gradient(circle at left, #1a0f27, #05050a);
+  color: #fff;
+}
+
+.stories-left h2 {
+  font-size: 3rem;
+  color: #fff;
+}
+
+.stories-left span {
+  color: #a78bfa;
+}
+
+.stories-left p {
+  margin-top: 20px;
+  max-width: 380px;
+  color: #cfcfd6;
+  font-size: 1.1rem;
+}
+
+.stories-right {
+  display: flex;
+  gap: 30px;
+}
+
+.story-card {
+  background: linear-gradient(180deg, #1a1027, #0c0814);
+  border-radius: 22px;
+  padding: 30px;
+  width: 100%;
+  max-width: 340px;
+  position: relative;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  background: #cfd3d4;
+  border-radius: 50%;
+  position: absolute;
+  top: 25px;
+  right: 25px;
+}
+
+.quote-icon {
+  color: #8b5cf6;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.story-text {
+  line-height: 1.6;
+  color: #e5e5f0;
+  margin-bottom: 30px;
+}
+
+.story-card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.story-card span {
+  font-size: 0.95rem;
+  color: #b3b3c6;
+}
+
+.story-dots {
+  grid-column: 2;
+  margin-top: 40px;
+  display: flex;
+  gap: 10px;
+}
+
+.story-dots span {
+  width: 8px;
+  height: 8px;
+  background: #555;
+  border-radius: 50%;
+}
+
+.story-dots .active {
+  background: #8b5cf6;
+}

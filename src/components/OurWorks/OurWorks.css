@@ -1,0 +1,64 @@
+.recent-works {
+  background: radial-gradient(circle at top, #241032, #05050a);
+  padding: 90px 5%;
+  text-align: center;
+  color: #fff;
+}
+
+.recent-title {
+  font-size: 3rem;
+  color: #a78bfa;
+  margin-bottom: 12px;
+}
+
+.recent-subtitle {
+  max-width: 760px;
+  margin: 0 auto 70px;
+  font-size: 1.1rem;
+  color: #d1d1dc;
+}
+
+.works-slider {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.work-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-10px);
+}
+
+.work-card img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 14px;
+}
+
+.slider-dots {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #555;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #8b5cf6;
+}

@@ -1,0 +1,76 @@
+.services {
+  background: radial-gradient(circle at top, #1a1027, #05050a);
+  padding: 80px 5%;
+  text-align: center;
+  color: #fff;
+}
+
+.services-title {
+  font-size: 3rem;
+  color: #9b7cff;
+  margin-bottom: 10px;
+}
+
+.services-subtitle {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  font-size: 1.1rem;
+  color: #cfcfd6;
+}
+
+.services-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.service-card {
+  background: linear-gradient(180deg, #1a1027, #0c0814);
+  border-radius: 20px;
+  padding: 40px 25px 0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+.service-card img {
+  max-width: 220px;
+  margin-bottom: -20px;
+}
+
+.service-content {
+  background: linear-gradient(135deg, #7b4dff, #5a2edc);
+  padding: 25px;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.service-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.service-content p {
+  font-size: 1rem;
+  color: #f0eefe;
+}
+
+.featured {
+  transform: translateY(-20px);
+}
+
+.services-btn {
+  margin-top: 60px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+.services-btn span {
+  margin-left: 6px;
+  font-size: 1.2rem;
+}

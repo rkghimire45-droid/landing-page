@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  height: 100px;
+  width: 100%;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #0f0a1a, #1b0f2e);
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Logo */
+.navbar-logo img {
+  max-height: 55px;
+  width: auto;
+}
+
+
+.logo-icon {
+  font-size: 32px;
+}
+
+.logo-text {
+  letter-spacing: 2px;
+}
+
+/* Menu */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar-menu li {
+  cursor: pointer;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu li:hover {
+  color: #9b5cff;
+}
+
+/* Right Button */
+.navbar-action {
+  position: relative;
+}
+
+.global-btn {
+  background: linear-gradient(135deg, #8a4fff, #6f35ff);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.arrow {
+  font-size: 10px;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: #1f1438;
+  border-radius: 8px;
+  padding: 10px 0;
+  width: 140px;
+}
+
+.dropdown p {
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dropdown p:hover {
+  background: #2b1b52;
+}

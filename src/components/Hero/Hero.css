@@ -1,0 +1,76 @@
+.hero {
+  min-height: calc(100vh - 70px); /* navbar height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* SAME STYLE AS NAVBAR */
+  background: linear-gradient(
+    135deg,
+    #0b0614,
+    #160b2d,
+    #2b155a
+  );
+
+  color: #ffffff;
+  padding: 4rem 2rem;
+}
+
+.hero-content {
+  max-width: 1100px;
+  text-align: center;
+}
+
+/* Big outline background text */
+.hero-outline {
+  font-size: clamp(3.5rem, 10vw, 8rem);
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(180, 140, 255, 0.25);
+  display: block;
+  line-height: 1;
+}
+
+/* Main headline */
+.hero-highlight {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  background: linear-gradient(90deg, #7c5cff, #b89cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+  margin: 1.5rem auto 2.5rem;
+  max-width: 750px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #e6e1f5;
+}
+
+/* Buttons */
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-outline {
+  border: 1px solid #8f6bff;
+  color: #8f6bff;
+}
+
+.btn-outline:hover {
+  background: #8f6bff;
+  color: #ffffff;
+}
