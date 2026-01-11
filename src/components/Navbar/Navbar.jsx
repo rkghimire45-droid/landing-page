@@ -1,42 +1,53 @@
 import "./Navbar.css";
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 function Navbar() {
   const [open, setOpen] = useState(false);
+  const location = useLocation();
 
   return (
     <nav className="navbar">
       {/* Logo */}
       <div className="navbar-logo">
-        <img
-            src="/logo.png" 
-            alt="Logo"
-            className="h-100 w-100 object-contain"
-        />
+        <Link to="/">
+          <img src="/logo.png" alt="Logo" />
+        </Link>
       </div>
 
       {/* Menu */}
       <ul className="navbar-menu">
-        <li>About</li>
-        <li>Services</li>
-        <li>Our Works</li>
-        <li>Testimonials</li>
-        <li>Blogs</li>
-        <li>Contact</li>
+        <li className={location.pathname === "/about" ? "active" : ""}>
+          <Link to="/about">About</Link>
+        </li>
+        <li className={location.pathname === "/services" ? "active" : ""}>
+          <Link to="/services">Services</Link>
+        </li>
+        <li className={location.pathname === "/works" ? "active" : ""}>
+          <Link to="/works">Our Works</Link>
+        </li>
+        <li className={location.pathname === "/testimonials" ? "active" : ""}>
+          <Link to="/testimonials">Testimonials</Link>
+        </li>
+        <li className={location.pathname === "/blogs" ? "active" : ""}>
+          <Link to="/blogs">Blogs</Link>
+        </li>
+        <li className={location.pathname === "/contact" ? "active" : ""}>
+          <Link to="/contact">Contact</Link>
+        </li>
       </ul>
 
-      {/* Global Dropdown */}
+      {/* Dropdown */}
       <div className="navbar-action">
-        <button className="global-btn" onClick={() => setOpen(!open)}>
-          📍 Global <span className="arrow">▼</span>
+        <button onClick={() => setOpen(!open)}>
+          📍 Global ▼
         </button>
 
         {open && (
           <div className="dropdown">
-            <p>Australia</p>
-            <p>Nepal</p>
-            <p>USA</p>
+            <p onClick={() => setOpen(false)}>Australia</p>
+            <p onClick={() => setOpen(false)}>Nepal</p>
+            <p onClick={() => setOpen(false)}>USA</p>
           </div>
         )}
       </div>
